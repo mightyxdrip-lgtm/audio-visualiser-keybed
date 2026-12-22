@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phasefield — Audio visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="title"><span class="logo">≋</span><b>Phasefield</b></div>
+    <small>Audio visualizer</small>
+  </header>
+  <main>
+    <h1>Keybed<i>.</i></h1>
+    <p>
+      Watch the bass lift the keys on the left. Drop your own song onto the keyboard to try it.
+    </p>
+    <section class="stage">
+      <canvas id="view"></canvas>
+      <div class="player">
+        <button id="play" aria-label="Play">▶</button>
+        <div class="track">
+          <small id="source">30-second preview</small><br>
+          <strong id="nameEl">I Like Me Better · Lauv</strong>
+        </div>
+        <button id="upload">↑ Choose a song</button>
+        <input id="file" hidden type="file" accept="audio/*">
+      </div>
+    </section>
+    <div class="panel">
+      <label>
+        Bounce height
+        <input id="gain" type="range" min="20" max="160" value="85">
+      </label>
+      <label>Ball color<span id="colors"></span></label>
+    </div>
+    <footer>
+      <small id="status" role="status">● READY</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #101116;
+  color: #f2f1e8;
+  font: 15px Arial, sans-serif;
+}
+main,
+header {
+  max-width: 1320px;
+  margin: auto;
+  padding: 22px 5vw;
+}
+header,
+.player,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+header {
+  padding-block: 14px;
+  border-bottom: 1px solid #393b37;
+}
+b {
+  font-size: 21px;
+  letter-spacing: -1px;
+}
+i {
+  color: #69ebff;
+}
+small,
+label,
+button {
+  font: 11px monospace;
+  letter-spacing: 1px;
+}
+small,
+label {
+  color: #b6bbb0;
+}
+h1 {
+  font-size: clamp(38px, 5vw, 64px);
+  letter-spacing: -0.075em;
+  margin: 12px 0 6px;
+}
+p {
+  color: #b6bbb0;
+  margin: 0 0 24px;
+}
+.stage {
+  position: relative;
+  background: #141911;
+  border: 1px solid #323440;
+  border-radius: 14px;
+  overflow: hidden;
+}
+canvas {
+  width: 100%;
+  height: clamp(275px, 47vw, 630px);
+  display: block;
+}
+.player {
+  padding: 14px 20px;
+  border-top: 1px solid #393a46;
+  background: #191b23;
+}
+button {
+  cursor: pointer;
+  border: 1px solid #484d43;
+  border-radius: 7px;
+  background: #252823;
+  color: #f2f1e8;
+  padding: 11px;
+}
+button:hover {
+  border-color: #c1fa65;
+}
+#play {
+  background: #69ebff;
+  color: #151b10;
+  font-size: 17px;
+  min-width: 44px;
+}
+.track {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.panel {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 22px 0;
+}
+label {
+  display: grid;
+  gap: 10px;
+}
+input {
+  accent-color: #bef266;
+}
+.sw {
+  border-radius: 50%;
+  padding: 0;
+  width: 25px;
+  height: 25px;
+  border: 4px solid #101211;
+}
+.sw[aria-pressed="true"] {
+  outline: 1px solid white;
+}
+footer {
+  justify-content: flex-end;
+  border-top: 1px solid #343730;
+  padding: 15px 0;
+  color: #93998d;
+}
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo {
+  font-size: 27px;
+  color: #69ebff;
+}
+@media (max-width: 550px) {
+  .panel {
+    gap: 17px;
+  }
+  .player {
+    padding: 12px;
+  }
+}
