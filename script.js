@@ -8,10 +8,11 @@ for (const [color, title] of [
   ["#ac99ff", "Violet"],
   ["#ff9366", "Coral"],
 ]) {
-  let b = document.createElement("button");
+  const b = document.createElement("button");
   b.className = "sw";
   b.style.background = color;
   b.ariaLabel = title;
+  b.title = title;
   b.setAttribute("aria-pressed", color === accentColor);
   b.onclick = () => {
     accentColor = color;
@@ -126,7 +127,7 @@ async function load(f) {
     beats = map;
     offset = 0;
     loading = false;
-    source.textContent = f === preview ? "30-second preview" : "Your song";
+    source.textContent = f === preview ? "Keybed original" : "Your song";
     nameEl.textContent = f.name;
     await start();
   } catch {
@@ -137,10 +138,10 @@ async function load(f) {
   }
 }
 const preview = {
-  name: "I Like Me Better · Lauv",
+  name: "Pocket Detour",
   async arrayBuffer() {
     const r = await fetch(
-      "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/49/cc/1249cc81-a570-f4fe-ad01-c9d9fddf5601/mzaf_10704657862018478118.plus.aac.p.m4a",
+      "./pocket-detour.wav",
     );
     if (!r.ok) throw Error();
     return r.arrayBuffer();
